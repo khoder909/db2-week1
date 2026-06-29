@@ -1,0 +1,4 @@
+User(UserId[PK],Name,Email[Unique])
+Book(BookId[PK],Title,Price)
+Order(OrderId[PK],User[FK->User.UserId],OrderDate,TotalAmount)
+Order-Items(OrderId[FK],BookId[FK],Quantity)
